@@ -448,6 +448,7 @@ Therefore, Lighthouse results should be interpreted using repeated clean runs wh
 The final score of **81** is verified from the provided after-optimization Lighthouse screenshot, but Lighthouse scores can vary between runs depending on browser state and loading conditions.
 
 ---
+## 15. Final WAVE Results
 
  **0 WAVE errors on audited pages.**
 
